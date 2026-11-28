@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed-dim": "#b5ccba", "secondary-container": "#c7e7d1", "on-primary-fixed-variant": "#304d3f", "on-tertiary-container": "#89a08f", "on-tertiary": "#ffffff", "error-container": "#ffdad6", "on-primary": "#ffffff", "surface-dim": "#dedad0", "on-surface-variant": "#424844", "surface-variant": "#e7e2d8", "inverse-primary": "#adcebc", "on-tertiary-fixed": "#0b1f14", "on-primary-container": "#82a291", "surface-container-low": "#f8f3e9", "on-background": "#1d1c16", "tertiary": "#0d2216", "primary-fixed": "#c9ead7", "secondary-fixed": "#caead4", "on-tertiary-fixed-variant": "#374b3e", "surface-container-highest": "#e7e2d8", "error": "#ba1a1a", "secondary-fixed-dim": "#aeceb8", "on-error": "#ffffff", "on-secondary-fixed": "#042013", "outline-variant": "#c2c8c2", "tertiary-fixed": "#d0e9d6", "surface-container-high": "#ede8de", "primary": "#042217", "inverse-surface": "#32302a", "inverse-on-surface": "#f5f0e6", "on-primary-fixed": "#022015", "surface-bright": "#fef9ee", "tertiary-container": "#23372a", "surface-container": "#f2ede3", "surface-tint": "#476556", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff", "background": "#fef9ee", "on-secondary-container": "#4c6957", "outline": "#727974", "on-secondary": "#ffffff", "primary-fixed-dim": "#adcebc", "surface": "#fef9ee", "on-secondary-fixed-variant": "#314d3c", "secondary": "#486553", "primary-container": "#1b382b", "on-surface": "#1d1c16" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-md": "1rem", "gutter": "1rem", "space-xl": "2.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "margin": "1.25rem" }, "fontFamily": { "body-md": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Outfit"], "headline-lg": ["Outfit"], "label-lg": ["Inter"], "display-counter": ["Outfit"], "headline-lg-mobile": ["Outfit"], "body-lg": ["Inter"], "headline-sm": ["Outfit"], "label-md": ["Inter"], "display-counter-mobile": ["Outfit"], "label-sm": ["Inter"] }, "fontSize": { "body-md": ["15px", { "lineHeight": "23px", "fontWeight": "400" }], "body-sm": ["13px", { "lineHeight": "19px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "500" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }], "display-counter": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "300" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "500" }], "display-counter-mobile": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "300" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fef9ee;color:#1d1c16;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased pt-safe pb-safe flex flex-col min-h-screen"><main class="flex flex-col relative w-full bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-space-xl">
+<!-- Minimal Top Header Bar -->
+<div class="flex items-center justify-between py-space-md mt-space-xs">
+<button aria-label="Minimize or pause session" class="flex items-center justify-center w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors active:scale-95 text-on-surface-variant" id="minimize-btn" type="button">
+<span class="material-symbols-outlined text-body-lg">arrow_back_ios_new</span>
+</button>
+<div class="flex items-center space-x-space-xs bg-surface-container px-space-md py-1.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface-variant tracking-wider uppercase font-medium">In Remembrance</span>
+</div>
+<div class="w-10 flex justify-end">
+<button aria-label="Gentle breath cue toggle" class="flex items-center justify-center w-10 h-10 rounded-full text-secondary hover:text-primary transition-colors" id="audio-cue-toggle" type="button">
+<span class="material-symbols-outlined text-body-lg" id="cue-icon">air</span>
+</button>
+</div>
+</div>
+<!-- Center Sanctuary / Timer Stage -->
+<div class="relative flex flex-col items-center justify-center my-auto py-space-lg select-none">
+<!-- Concentric Breathing Aura Rings (CSS-animated cadence cues) -->
+<div class="relative flex items-center justify-center w-72 h-72 sm:w-80 sm:h-80">
+<!-- Outermost Ambient Halo -->
+<div class="absolute inset-0 rounded-full bg-secondary-container/20 transition-transform duration-1000 ease-out transform scale-95 opacity-60" id="breath-halo-outer"></div>
+<!-- Middle Cadence Ring (Tactile Ripple) -->
+<div class="absolute inset-4 rounded-full bg-surface-container-high/60 transition-transform duration-700 ease-in-out" id="breath-halo-inner"></div>
+<!-- Core Sacred Well (Pebble Pad Surface) -->
+<div class="relative z-10 flex flex-col items-center justify-center w-60 h-60 sm:w-64 sm:h-64 rounded-full bg-surface-container shadow-sm cursor-pointer active:scale-[0.985] transition-all" id="session-tap-surface">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant/70 mb-1">Elapsed Time</span>
+<!-- Large Serene Monospace/Outfit Timer -->
+<div class="font-display-counter-mobile sm:font-display-counter text-display-counter-mobile sm:text-display-counter text-primary tracking-tight font-light tabular-nums" id="session-clock">
+          00:18:42
+        </div>
+<!-- Subtle Tap Feedback Hint -->
+<span class="font-label-md text-label-md text-secondary mt-1 tracking-normal opacity-75" id="tap-feedback">
+          Tap anywhere to mark
+        </span>
+</div>
+</div>
+<!-- Real-time Cadence & Pace Ticker -->
+<div class="flex flex-col items-center mt-space-xl space-y-space-xs text-center">
+<div class="inline-flex items-center bg-surface-container px-space-md py-1 rounded-full space-x-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-medium">Estimated Count</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface pt-1">
+<span class="font-headline-sm text-headline-sm text-primary font-medium" id="est-count">~820</span>
+<span class="text-on-surface-variant">Istighfar</span>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant/80">
+        Calibrated smoothly at <span class="font-medium text-secondary">44 / min</span>
+</p>
+</div>
+</div>
+<!-- Safety & Ambient Persistence Note -->
+<div class="flex items-center justify-center space-x-1.5 text-on-surface-variant/75 py-space-sm mb-space-md">
+<span class="material-symbols-outlined text-[16px]">lock_clock</span>
+<p class="font-label-sm text-label-sm text-center">
+      Screen remains gently awake · Auto-saved continuously
+    </p>
+</div>
+<!-- Primary Tactile Session End Action -->
+<div class="w-full flex flex-col items-center space-y-space-md mt-auto">
+<button class="w-full max-w-sm py-space-md px-space-lg rounded-full bg-primary-container text-on-primary font-headline-sm text-headline-sm active:bg-primary transition-all duration-200 shadow-sm flex items-center justify-center space-x-2" id="end-session-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>End Session &amp; Save</span>
+</button>
+<!-- Devotional Contemplation Micro-copy -->
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center max-w-xs leading-relaxed italic">
+      “Recite at your natural rhythm. Sincerity over speed.”
+    </p>
+</div>
+</div>
+<script>
+  (function() {
+    let secondsElapsed = 18 * 60 + 42;
+    const countRatePerMinute = 44;
+    let manualTaps = 0;
+    
+    const clockEl = document.getElementById('session-clock');
+    const estCountEl = document.getElementById('est-count');
+    const haloOuter = document.getElementById('breath-halo-outer');
+    const haloInner = document.getElementById('breath-halo-inner');
+    const tapSurface = document.getElementById('session-tap-surface');
+    const tapFeedback = document.getElementById('tap-feedback');
+    const cueIcon = document.getElementById('cue-icon');
+
+    // Format HH:MM:SS
+    function formatTime(totalSeconds) {
+      const h = Math.floor(totalSeconds / 3600);
+      const m = Math.floor((totalSeconds % 3600) / 60);
+      const s = totalSeconds % 60;
+      return [h, m, s].map(v => v < 10 ? '0' + v : v).join(':');
+    }
+
+    // Steady 1-second interval for clock & estimated count ticker
+    setInterval(() => {
+      secondsElapsed++;
+      clockEl.textContent = formatTime(secondsElapsed);
+      
+      // Calculate smooth projected pace
+      const projected = Math.round((secondsElapsed / 60) * countRatePerMinute) + manualTaps;
+      estCountEl.textContent = '~' + projected.toLocaleString();
+    }, 1000);
+
+    // Natural 4-second meditative cadence cycle for concentric aura breathing
+    let expanding = true;
+    setInterval(() => {
+      if (haloOuter && haloInner) {
+        if (expanding) {
+          haloOuter.classList.remove('scale-95', 'opacity-60');
+          haloOuter.classList.add('scale-110', 'opacity-90');
+          haloInner.classList.remove('scale-100');
+          haloInner.classList.add('scale-105');
+        } else {
+          haloOuter.classList.remove('scale-110', 'opacity-90');
+          haloOuter.classList.add('scale-95', 'opacity-60');
+          haloInner.classList.remove('scale-105');
+          haloInner.classList.add('scale-100');
+        }
+        expanding = !expanding;
+      }
+    }, 3800);
+
+    // Tactile silent affirmation tap on central pad
+    if (tapSurface) {
+      tapSurface.addEventListener('click', () => {
+        manualTaps++;
+        if (navigator.vibrate) {
+          navigator.vibrate(18); // ultra-soft haptic
+        }
+        if (tapFeedback) {
+          tapFeedback.textContent = 'Peace be upon your heart';
+          tapFeedback.classList.remove('opacity-75');
+          tapFeedback.classList.add('text-primary', 'font-medium');
+          setTimeout(() => {
+            tapFeedback.textContent = 'Tap anywhere to mark';
+            tapFeedback.classList.remove('text-primary', 'font-medium');
+            tapFeedback.classList.add('opacity-75');
+          }, 1800);
+        }
+      });
+    }
+
+    // Subtle audio/cadence indicator toggle
+    let cueActive = true;
+    const audioBtn = document.getElementById('audio-cue-toggle');
+    if (audioBtn && cueIcon) {
+      audioBtn.addEventListener('click', () => {
+        cueActive = !cueActive;
+        cueIcon.textContent = cueActive ? 'air' : 'airwave';
+      });
+    }
+
+    // Gentle finish confirmation handler
+    const endBtn = document.getElementById('end-session-btn');
+    if (endBtn) {
+      endBtn.addEventListener('click', () => {
+        if (navigator.vibrate) {
+          navigator.vibrate([24, 60, 24]);
+        }
+        endBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">refresh</span><span>Preserving Session...</span>';
+      });
+    }
+  })();
+</script></main></body></html>
