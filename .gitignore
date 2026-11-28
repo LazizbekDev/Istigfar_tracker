@@ -46,3 +46,6 @@ app.*.map.json
 
 # Release outputs
 /dist/
+
+# Tester emails are personal data — never commit
+/store/testers.csv

@@ -14,8 +14,8 @@ mosligi tekshirilgan.
 | Free or paid | Free |
 | Category | Lifestyle |
 | Tags | Religion, Meditation / Mindfulness (taklif qilingan teglardan mosini tanlang) |
-| Privacy policy URL | https://github.com/LazizbekDev/Istigfar_tracker/blob/main/PRIVACY.md |
-| Website | https://github.com/LazizbekDev/Istigfar_tracker |
+| Privacy policy URL | https://lazizbekdev.github.io/Istigfar_tracker/privacy/ |
+| Website | https://lazizbekdev.github.io/Istigfar_tracker/ |
 
 ## O'zbekcha (uz)
 

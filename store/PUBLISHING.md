@@ -31,7 +31,7 @@ Program Policies, US export laws) belgi qo'yib, **Create app** ni bosing.
 
 | Bo'lim | Javob |
 |---|---|
-| **Privacy policy** | https://github.com/LazizbekDev/Istigfar_tracker/blob/main/PRIVACY.md |
+| **Privacy policy** | https://lazizbekdev.github.io/Istigfar_tracker/privacy/ |
 | **App access** | All functionality is available without special access |
 | **Ads** | No, my app does not contain ads |
 | **Content rating** | So'rovnoma: Category — "All other app types". Zo'ravonlik, qo'rqinchli, jinsiy, so'kinish, giyohvand, qimor, foydalanuvchilar o'zaro muloqoti, joylashuvni ulashish, raqamli xaridlar — hammasiga **No**. Natija odatda "Everyone / 3+". |
