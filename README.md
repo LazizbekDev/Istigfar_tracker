@@ -1,5 +1,7 @@
 # Istig'for — seans, kalibrlash va maqsad kuzatuvchisi
 
+**English** · [O'zbekcha](README.uz.md)
+
 An offline-first Android app (Flutter) for tracking Istighfar sessions, a
 personal calibrated recitation pace, daily consistency and progress toward a
 target. The whole UI is in Uzbek (Latin). No account, no backend, no ads, no
@@ -163,4 +165,5 @@ aggregation.
 protection, atomic finish, calibration history preservation, add/edit/delete
 recalculation through the Riverpod layer, backup round trip and rejection of
 invalid files, reset.
-`test/widget/` — renders all four tabs with real data.
+`test/widget/` — renders all four tabs with real data, and the full
+tap-to-count calibration flow.
